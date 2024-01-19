@@ -23,7 +23,7 @@ The repository is organized into folders based on the main topic or domain of th
 4. Explore the project's README for instructions, code, and any additional resources.
 
 The research projects are:
-1. [METHOD-AND-SYSTEM-FOR-PRODUCT-RECOMMENDATION-BASED-ON-USER-INTERACTION](https://github.com/Praveen76/METHOD-AND-SYSTEM-FOR-PRODUCT-RECOMMENDATION-BASED-ON-USER-INTERACTION/)
+1. [Method and System for Product Recommendation Based on User Interaction](https://github.com/Praveen76/METHOD-AND-SYSTEM-FOR-PRODUCT-RECOMMENDATION-BASED-ON-USER-INTERACTION/)
 2. [IntelliLex: Revolutionizing Vocabulary Learning Through AI](https://github.com/Praveen76/IntelliLex-Revolutionizing-Vocabulary-Learning-Through-AI)
 
 ## Confidentiality Agreement
