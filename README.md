@@ -22,7 +22,7 @@ The repository is organized into folders based on the main topic or domain of th
 3. Each GitHub repository contains a README file that provides a brief overview of the patent or research paper.
 4. Explore the project's README for instructions, code, and any additional resources.
 
-The folders are:
+The research projects are:
 1. [METHOD-AND-SYSTEM-FOR-PRODUCT-RECOMMENDATION-BASED-ON-USER-INTERACTION](https://github.com/Praveen76/METHOD-AND-SYSTEM-FOR-PRODUCT-RECOMMENDATION-BASED-ON-USER-INTERACTION/)
 2. [IntelliLex: Revolutionizing Vocabulary Learning Through AI](https://github.com/Praveen76/IntelliLex-Revolutionizing-Vocabulary-Learning-Through-AI)
 
