@@ -3,7 +3,7 @@ This repository contains links to various GitHub repositories storing patent dra
 
 ## Table of Contents
 
-- [Introduction](#introduction)
+- [Motivation](#motivation)
 - [How to Use](#how-to-use)
 - [List of Research-Projects](#list-of-research-projects)
 - [Confidentiality Agreement](#confidentiality-agreement)
